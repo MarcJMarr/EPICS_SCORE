@@ -1,0 +1,32 @@
+
+#define r1 3
+#define g12 5
+#define b1 6
+#define r2 9
+#define b2 11
+void LEDPrint(int Red1, int Green12, int Blue1, int R2, int B2){    ///R,G,B, is the inputs for the strenght of the color that you want. from 0 to 255
+  analogWrite(r1,Red1);
+  analogWrite(g12,Green12);
+  analogWrite(b1,Blue1);
+  analogWrite(r2,R2);
+  analogWrite(b2,B2);
+}
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(r1,OUTPUT);
+  pinMode(g12,OUTPUT);
+  pinMode(b1,OUTPUT);
+  pinMode(r2,OUTPUT);
+  pinMode(b2,OUTPUT);
+}
+void loop() {
+  // put your main code here, to run repeatedly:
+  LEDPrint(255,255,255,255,255);
+  delay(3000);
+  LEDPrint(255,0,0,255,0);
+  delay(3000);
+  LEDPrint(0,0,255,0,255);
+  delay(3000);
+  LEDPrint(0,255,0,0,0);
+  delay(3000);
+}
