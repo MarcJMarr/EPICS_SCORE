@@ -1,0 +1,19 @@
+unsigned long starttime;
+unsigned long currenttime;
+unsigned long runtime;
+int time;
+
+void setup() {
+  // put your setup code here, to run once:
+  Serial.begin(9600);
+  starttime = millis();
+}
+void loop() {
+  // put your main code here, to run repeatedly:
+  currenttime = millis();
+  runtime = currenttime - starttime;
+  time = runtime / 1000;
+  Serial.print("this program has been running for ");
+  Serial.print(time);
+  Serial.println(" Seconds!");
+}
