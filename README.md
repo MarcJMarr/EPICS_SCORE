@@ -5,3 +5,4 @@ this project.
 
 
 **Some parts of the code may not function due to being out of date** 
+**AI was used for the RGB rainbow effect ONLY, all other code including the pin outs and ins were written by me exclusively!*
